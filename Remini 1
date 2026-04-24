@@ -1,0 +1,15 @@
+[
+  {
+    "appName": "Remini",
+    "packageName": "com.bigwinepot.nwdn.international",
+    "versionCode": 202520723,
+    "updateUrl": "https://t.me/romanticboymizan1",
+    "title": "New Update Available",
+    "description": "Please update to the latest version to enjoy new features and improvements.",
+    "isForce": false,
+    "isExpired": false,
+    "expiryDate": "2026-06-24",
+    "closeButtonText": "Later",
+    "updateButtonText": "Update Now"
+  }
+]
