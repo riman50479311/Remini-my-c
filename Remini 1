@@ -6,7 +6,7 @@
     "updateUrl": "https://t.me/romanticboymizan1",
     "title": "New Update Available",
     "description": "Please update to the latest version to enjoy new features and improvements.",
-    "isForce": false,
+    "isForce": true,
     "isExpired": false,
     "expiryDate": "2026-06-24",
     "closeButtonText": "Later",
